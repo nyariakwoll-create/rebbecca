@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG 4 - Quality Education Initiative</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🎓 SDG 4 Initiative</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#problem">Problem</a></li>
+                <li><a href="#solution">Solution</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Quality Education for All</h1>
+            <p>Bridging the educational gap through technology and accessibility</p>
+            <button class="cta-btn" onclick="scrollToSection('problem')">Learn More</button>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section id="problem" class="section problem-section">
+        <div class="container">
+            <h2>The Problem: Educational Inequality</h2>
+            <p class="section-intro">Over 250 million children worldwide are out of school, and 258 million are denied education due to poverty and lack of resources.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">258M</div>
+                    <div class="stat-label">Children out of school</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">57%</div>
+                    <div class="stat-label">Limited internet access in rural areas</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4B</div>
+                    <div class="stat-label">People without broadband</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1.5B</div>
+                    <div class="stat-label">Students affected by school closures</div>
+                </div>
+            </div>
+
+            <div class="problems-list">
+                <h3>Key Challenges:</h3>
+                <ul>
+                    <li>💰 Lack of funding for education infrastructure</li>
+                    <li>🌐 Limited internet connectivity in rural areas</li>
+                    <li>👨‍🏫 Shortage of qualified teachers</li>
+                    <li>📚 Inadequate learning materials and resources</li>
+                    <li>👧 Gender disparity in education access</li>
+                    <li>🏫 Poor school facilities and infrastructure</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="section solution-section">
+        <div class="container">
+            <h2>Our Solution: AccessLearning Platform</h2>
+            <p class="section-intro">An inclusive digital platform providing free quality education to underprivileged students worldwide.</p>
+
+            <div class="solution-features">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Offline Access</h3>
+                    <p>Download courses to learn without internet connection</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Personalized Learning</h3>
+                    <p>Adaptive courses tailored to individual learning pace</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Community Support</h3>
+                    <p>Peer learning and mentor connections</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Recognized Certificates</h3>
+                    <p>Earn verified credentials valued by employers</p>
+                </div>
+            </div>
+
+            <!-- Interactive Course Explorer -->
+            <div class="course-explorer">
+                <h3>Explore Available Courses</h3>
+                <div class="course-filters">
+                    <button class="filter-btn active" onclick="filterCourses('all')">All</button>
+                    <button class="filter-btn" onclick="filterCourses('stem')">STEM</button>
+                    <button class="filter-btn" onclick="filterCourses('languages')">Languages</button>
+                    <button class="filter-btn" onclick="filterCourses('skills')">Skills</button>
+                </div>
+
+                <div class="courses-grid" id="coursesGrid">
+                    <!-- Courses will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Interactive Assessment Tool -->
+            <div class="assessment-section">
+                <h3>Test Your Knowledge</h3>
+                <div class="quiz-container">
+                    <div class="quiz-question" id="quizContainer">
+                        <!-- Quiz will load here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="section impact-section">
+        <div class="container">
+            <h2>Measurable Impact</h2>
+            
+            <div class="impact-dashboard">
+                <div class="impact-metric">
+                    <div class="metric-circle">
+                        <span id="studentCount">0</span>
+                        <span class="metric-unit">K+</span>
+                    </div>
+                    <p>Students Enrolled</p>
+                </div>
+                <div class="impact-metric">
+                    <div class="metric-circle">
+                        <span id="certificateCount">0</span>
+                        <span class="metric-unit">K+</span>
+                    </div>
+                    <p>Certificates Awarded</p>
+                </div>
+                <div class="impact-metric">
+                    <div class="metric-circle">
+                        <span id="countryCount">0</span>
+                        <span class="metric-unit"></span>
+                    </div>
+                    <p>Countries Reached</p>
+                </div>
+                <div class="impact-metric">
+                    <div class="metric-circle">
+                        <span id="hourCount">0</span>
+                        <span class="metric-unit">M+</span>
+                    </div>
+                    <p>Learning Hours</p>
+                </div>
+            </div>
+
+            <div class="success-stories">
+                <h3>Success Stories</h3>
+                <div class="stories-grid">
+                    <div class="story-card">
+                        <div class="story-avatar">👩‍🎓</div>
+                        <h4>Amara - Ghana</h4>
+                        <p>"I completed 5 courses and got hired as a junior developer. My life has changed completely!"</p>
+                        <div class="story-rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-avatar">👦‍🎓</div>
+                        <h4>Kumar - India</h4>
+                        <p>"Offline access helped me study even in my village without stable internet."</p>
+                        <div class="story-rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-avatar">👩‍🎓</div>
+                        <h4>Sofia - Brazil</h4>
+                        <p>"The personalized learning path made it easy to balance work and studies."</p>
+                        <div class="story-rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="section resources-section">
+        <div class="container">
+            <h2>Get Started Today</h2>
+            
+            <div class="signup-form">
+                <h3>Join the Movement</h3>
+                <form id="signupForm" onsubmit="handleSignup(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Select Interest</option>
+                            <option value="stem">STEM</option>
+                            <option value="languages">Languages</option>
+                            <option value="business">Business Skills</option>
+                            <option value="creative">Creative Arts</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">Start Learning Free</button>
+                </form>
+            </div>
+
+            <div class="additional-resources">
+                <h3>Additional Resources</h3>
+                <div class="resources-grid">
+                    <a href="#" class="resource-link">
+                        <span class="resource-icon">📊</span>
+                        <span>SDG 4 Report 2024</span>
+                    </a>
+                    <a href="#" class="resource-link">
+                        <span class="resource-icon">🎬</span>
+                        <span>How It Works Video</span>
+                    </a>
+                    <a href="#" class="resource-link">
+                        <span class="resource-icon">📖</span>
+                        <span>Case Studies</span>
+                    </a>
+                    <a href="#" class="resource-link">
+                        <span class="resource-icon">💬</span>
+                        <span>Community Forum</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>We're committed to achieving SDG 4: Quality Education for all by leveraging technology and innovation.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#problem">Our Problem</a></li>
+                        <li><a href="#solution">Our Solution</a></li>
+                        <li><a href="#impact">Impact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Twitter</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SDG 4 Initiative. All rights reserved. | Working towards Quality Education for All</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
